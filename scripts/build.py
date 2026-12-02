@@ -310,7 +310,7 @@ def header_svg(t, byline="Jarrad Hicks, co-founder and CEO"):
 <text x="{W-56}" y="72" text-anchor="end" font-family="{SANS}" font-size="12" letter-spacing="2.5" fill="{t["muted"]}">GETPARALO.COM</text>
 </g>
 <text x="54" y="188" font-family="{SERIF}" font-size="76" fill="{t["ink"]}">{anim("opacity",0,1,0.25,0.9)}Golf clubs deserve better.</text>
-<text x="56" y="236" font-family="{SANS}" font-size="20" fill="{t["muted"]}">{anim("opacity",0,1,0.55,0.9)}One system for the entire club. Tee sheet, competitions, live scoring, member app, wearables, EPOS, finance.</text>
+<text x="56" y="236" font-family="{SANS}" font-size="20" fill="{t["muted"]}">{anim("opacity",0,1,0.55,0.9)}One system for the entire club. Tee sheet, competitions, live scoring, member app, wearables, POS, finance.</text>
 <line x1="56" x2="{W-56}" y1="286" y2="286" stroke="{t["hair"]}" stroke-width="1">{anim("x2",56,W-56,0.7,1.4)}</line>
 <text x="56" y="312" font-family="{SERIF}" font-size="17" font-style="italic" fill="{t["ink"]}" opacity="0.9">{anim("opacity",0,0.9,1.3,0.9)}We move at the pace of quality.</text>
 <text x="{W-56}" y="312" text-anchor="end" font-family="{SANS}" font-size="13" fill="{t["muted"]}">{anim("opacity",0,1,1.3,0.9)}{byline}</text>
