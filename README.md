@@ -3,7 +3,7 @@
   <img alt="Paralo. Golf clubs deserve better." src="assets/header-light.svg" width="100%">
 </picture>
 
-I'm Jarrad, co-founder and CEO of [Paralo](https://getparalo.com). We build the operating system for private members' golf clubs: tee sheet, competitions, live scoring, the member app on phone and wrist, EPOS, finance. One integrated system, built from scratch, hosted in the UK.
+I'm Jarrad, co-founder and CEO of [Paralo](https://getparalo.com). We build the operating system for private members' golf clubs: tee sheet, competitions, live scoring, the member app on phone and wrist, POS, finance. One integrated system, built from scratch, hosted in the UK.
 
 Most of the work lives in private repositories. The cadence does not.
 
@@ -31,7 +31,7 @@ Most of the work lives in private repositories. The cadence does not.
 | --- | --- |
 | **ClubOS** | The club's control plane. Tee sheet, competitions, membership, comms, finance. |
 | **Member app** | iPhone, Apple Watch and widgets. Scoring, booking, leaderboards. Quiet by design. |
-| **EPOS** | The till in the bar and pro shop, on the same member accounts as everything else. |
+| **POS** | The till in the bar and pro shop, on the same member accounts as everything else. |
 | **Clubhouse screens** | Live leaderboards and tee boards. |
 | **Club website** | Designed and built in-house, sharing one spine with the club system. |
 
