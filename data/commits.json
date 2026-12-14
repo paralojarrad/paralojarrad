@@ -2,7 +2,7 @@
  "me": "paralojarrad",
  "org": "getparalo",
  "first": "2026-05-31",
- "until": "2026-12-10",
+ "until": "2026-12-14",
  "counts": [
   0,
   0,
@@ -197,12 +197,16 @@
   94,
   72,
   175,
-  55
+  239,
+  152,
+  158,
+  116,
+  37
  ],
- "total": 11127,
+ "total": 11774,
  "repos": 14,
- "commits": 5220,
- "prs": 5907,
- "active_days": 123,
- "streak": 53
+ "commits": 5550,
+ "prs": 6224,
+ "active_days": 127,
+ "streak": 57
 }
